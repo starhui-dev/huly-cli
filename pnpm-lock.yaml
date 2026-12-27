@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@firfi/huly-mcp':
-        specifier: 0.57.1
-        version: 0.57.1
+        specifier: 0.57.2
+        version: 0.57.2
       commander:
         specifier: 15.0.0
         version: 15.0.0
@@ -195,8 +195,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@firfi/huly-mcp@0.57.1':
-    resolution: {integrity: sha512-jemNn1g1goSyoSHt+Pr5va0MUhNV22Nfz/GFSbhOPqFm/DkUXOoAQvihpd4GKMQf3TfLRcCAO5v67Z8irmnA8Q==}
+  '@firfi/huly-mcp@0.57.2':
+    resolution: {integrity: sha512-B45M29Fmg1uGHHfr/88uJlLS6zeHJR/LIYNwLh6/iffcEWuGXx7oEi4rO8UdrdGG5JZfKUI/wALzqUpHdr0fdw==}
     engines: {node: '>=22.19.0'}
     hasBin: true
 
@@ -1245,7 +1245,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.0':
     optional: true
 
-  '@firfi/huly-mcp@0.57.1':
+  '@firfi/huly-mcp@0.57.2':
     dependencies:
       '@napi-rs/keyring': 2.1.2
       dbus-next: 0.10.2
